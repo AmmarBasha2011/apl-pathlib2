@@ -3,7 +3,7 @@
  "package": "pathlib2",
  "version": "1.0.0",
  "title": "مكتبة pathlib2 للغة APL",
- "description": "مكتبة pathlib2 للغة APL. كلمات عربية للغة APL تلف حزمة pathlib2.",
+ "description": "مسارات الملفات كائنياً بأسماء عربية: المسارات النقية والعمليات عليها.",
  "entry": "pathlib2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
